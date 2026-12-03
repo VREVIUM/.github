@@ -1,5 +1,5 @@
 <div align="center">
-  <!-- Animated Logo (Pulsing effect using standard image display) -->
+  <!-- Animated Logo -->
   <img src="https://github.com/VREVIUM.png" alt="VREVIUM Logo" width="180" style="border-radius: 50%; box-shadow: 0px 4px 15px rgba(0, 153, 255, 0.5);">
   
   <br><br>
@@ -9,7 +9,15 @@
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Welcome+to+VREVIUM;Innovation+%26+Vision;Building+Next-Gen+Solutions;Engineering+the+Future" alt="Typing SVG" />
   </a>
 
-  <br>
+  <br><br>
+
+  <!-- Website CTA -->
+  <h3>🌐 Visit our official website to see our full portfolio and get in touch!</h3>
+  <a href="https://vrevium.github.io/">
+    <img src="https://img.shields.io/badge/Visit_Website-vrevium.github.io-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Website">
+  </a>
+
+  <br><br>
 
   <!-- Status Badges -->
   <p>
@@ -21,7 +29,7 @@
 
 ---
 
-## 🏛️ Organization Overview & Foundation
+## 🏛️ Organization Overview
 **VREVIUM** is a forward-thinking technology organization built on the foundation of pushing boundaries and delivering next-generation digital solutions. We believe that true innovation requires both a bold imagination (Vision) and the technical expertise to execute it (Innovation). 
 
 Our organization is structured to foster collaboration, security, and rapid development, ensuring that every project we undertake is built on a scalable and robust foundation.
@@ -38,7 +46,7 @@ Our organization is structured to foster collaboration, security, and rapid deve
 
 ---
 
-## 👥 Founder & Core Team
+## 👥 Founders & Core Team
 
 <table align="center">
   <tr>
@@ -49,20 +57,22 @@ Our organization is structured to foster collaboration, security, and rapid deve
         <sub><b>Rajat K. Swain</b></sub>
       </a>
       <br />
-      <sub>Founder & Admin/Owner</sub>
-      <br />
-      <sub>Core Architecture & Organization Management</sub>
+      <sub><b>FOUNDER</b></sub>
+      <br /><br />
+      <sub><b>Core Focus:</b></sub><br />
+      <sub>PRODUCT ARCHITECTURE • ENGINEERING • SYSTEMS THINKING • PRODUCT VISION • DESIGN DIRECTION</sub>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/byours015">
-        <img src="https://github.com/byours015.png" width="120px;" alt="Byours" style="border-radius: 50%; border: 3px solid #38BDF8;"/>
+        <img src="https://github.com/byours015.png" width="120px;" alt="Bhushan" style="border-radius: 50%; border: 3px solid #38BDF8;"/>
         <br />
-        <sub><b>Byours</b></sub>
+        <sub><b>Bhushan</b></sub>
       </a>
       <br />
-      <sub>Founder & Admin/Owner</sub>
-      <br />
-      <sub>Development, Operations & Strategic Growth</sub>
+      <sub><b>FOUNDER</b></sub>
+      <br /><br />
+      <sub><b>Core Focus:</b></sub><br />
+      <sub>PRODUCT ENGINEERING • TECHNOLOGY STRATEGY • TECHNICAL INFRASTRUCTURE • BRAND SYSTEMS</sub>
     </td>
   </tr>
 </table>
