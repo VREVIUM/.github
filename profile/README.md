@@ -1,77 +1,76 @@
 <div align="center">
   <!-- Animated Logo -->
-  <img src="https://github.com/VREVIUM.png" alt="VREVIUM Logo" width="180" style="border-radius: 50%; box-shadow: 0px 4px 15px rgba(0, 153, 255, 0.5);">
+  <img src="https://github.com/VREVIUM.png" alt="VREVIUM Logo" width="160" style="border-radius: 50%; box-shadow: 0px 4px 20px rgba(0, 153, 255, 0.6);">
   
   <br><br>
 
   <!-- Animated Typing Effect -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Welcome+to+VREVIUM;Innovation+%26+Vision;Building+Next-Gen+Solutions;Engineering+the+Future" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Engineering+Ideas+Into+Reality;Innovation+%26+Vision;We+Build+Problem+Solvers;Next-Gen+Digital+Solutions" alt="Typing SVG" />
   </a>
 
   <br><br>
 
   <!-- Website CTA -->
-  <h3>🌐 Visit our official website to see our full portfolio and get in touch!</h3>
+  <h3>🌐 Explore our work and start a conversation</h3>
   <a href="https://vrevium.github.io/">
     <img src="https://img.shields.io/badge/Visit_Website-vrevium.github.io-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Website">
   </a>
 
   <br><br>
 
-  <!-- Status Badges -->
+  <!-- Status & Focus Badges -->
   <p>
     <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge&logo=github" alt="Status">
-    <img src="https://img.shields.io/badge/Organization-Private-red?style=for-the-badge&logo=shield" alt="Org Type">
-    <img src="https://img.shields.io/badge/Focus-Innovation-blueviolet?style=for-the-badge&logo=rocket" alt="Focus">
+    <img src="https://img.shields.io/badge/Focus-Product_Engineering-blueviolet?style=for-the-badge&logo=rocket" alt="Focus">
+    <img src="https://img.shields.io/badge/Mode-Async_First-orange?style=for-the-badge&logo=clock" alt="Mode">
   </p>
 </div>
 
 ---
 
-## 🏛️ Organization Overview
-**VREVIUM** is a forward-thinking technology organization built on the foundation of pushing boundaries and delivering next-generation digital solutions. We believe that true innovation requires both a bold imagination (Vision) and the technical expertise to execute it (Innovation). 
+## 🏛️ The VREVIUM Philosophy
 
-Our organization is structured to foster collaboration, security, and rapid development, ensuring that every project we undertake is built on a scalable and robust foundation.
+**VREVIUM** is not just a repository; it is an engineering studio built on the belief that **execution is the only metric that matters**. We operate at the intersection of product architecture and systems thinking, turning abstract ideas into robust, scalable software that solves real-world problems.
 
----
-
-## 🎯 Mission & Vision
-
-> ### 🚀 **Our Mission**
-> To empower businesses and individuals by engineering high-quality, scalable, and secure software solutions that solve real-world problems and drive digital transformation.
-
-> ### 🌌 **Our Vision**
-> To be a global leader in technological innovation, creating a future where seamless technology bridges the gap between human imagination and digital reality.
+We don't just write code. We architect solutions. Our foundation is built on technical ownership, where the people designing the system are the same people writing, testing, and deploying it[reference:1]. This ensures that every line of code is intentional, every system is maintainable, and every product is built to last.
 
 ---
 
-## 👥 Founders & Core Team
+## 🧠 Founder Capabilities & Engineering Mindset
+
+We are a two-person founding team with a complementary skill set that covers the entire product lifecycle—from the first architectural decision to the final deployment.
 
 <table align="center">
   <tr>
-    <td align="center" width="50%">
+    <td align="center" width="50%" valign="top">
       <a href="https://github.com/RAJATKSWAIN">
-        <img src="https://github.com/RAJATKSWAIN.png" width="120px;" alt="Rajat K. Swain" style="border-radius: 50%; border: 3px solid #38BDF8;"/>
+        <img src="https://github.com/RAJATKSWAIN.png" width="130px;" alt="Rajat K. Swain" style="border-radius: 50%; border: 3px solid #38BDF8;"/>
         <br />
         <sub><b>Rajat K. Swain</b></sub>
       </a>
       <br />
       <sub><b>FOUNDER</b></sub>
       <br /><br />
-      <sub><b>Core Focus:</b></sub><br />
+      <p><b>Product Architecture & Engineering</b></p>
+      <p align="left">Rajat leads the technical direction and design intent at VREVIUM. His focus is on building systems that are simple on the surface but rigorous underneath—architecting the core infrastructure that allows ambitious ideas to ship, scale, and stay true to their original vision.</p>
+      <br />
+      <p><b>Core Competencies:</b></p>
       <sub>PRODUCT ARCHITECTURE • ENGINEERING • SYSTEMS THINKING • PRODUCT VISION • DESIGN DIRECTION</sub>
     </td>
-    <td align="center" width="50%">
+    <td align="center" width="50%" valign="top">
       <a href="https://github.com/byours015">
-        <img src="https://github.com/byours015.png" width="120px;" alt="Bhushan" style="border-radius: 50%; border: 3px solid #38BDF8;"/>
+        <img src="https://github.com/byours015.png" width="130px;" alt="Bhushan" style="border-radius: 50%; border: 3px solid #38BDF8;"/>
         <br />
         <sub><b>Bhushan</b></sub>
       </a>
       <br />
       <sub><b>FOUNDER</b></sub>
       <br /><br />
-      <sub><b>Core Focus:</b></sub><br />
+      <p><b>Product Engineering & Technology Strategy</b></p>
+      <p align="left">Bhushan turns product direction into dependable systems at VREVIUM. He focuses on the foundations that let ambitious ideas become reality—from technical strategy and infrastructure to the brand systems that keep the work coherent and the user experience seamless.</p>
+      <br />
+      <p><b>Core Competencies:</b></p>
       <sub>PRODUCT ENGINEERING • TECHNOLOGY STRATEGY • TECHNICAL INFRASTRUCTURE • BRAND SYSTEMS</sub>
     </td>
   </tr>
@@ -79,7 +78,9 @@ Our organization is structured to foster collaboration, security, and rapid deve
 
 ---
 
-## 🚀 Future Product Development Roadmap
+## 🚀 What We Build (Execution & Roadmap)
+
+Our roadmap is not a wishlist; it is a technical trajectory. We are focused on building high-performance applications that leverage modern architectures to solve complex problems.
 
 <div align="center">
   <img src="https://img.shields.io/badge/Phase_1-Next--Gen_Web_Apps-blue?style=flat-square" alt="Phase 1">
@@ -89,13 +90,42 @@ Our organization is structured to foster collaboration, security, and rapid deve
 <br>
 
 *   **🔭 Phase 1: Next-Gen Web Applications**
-    *   Building highly responsive, user-centric platforms with modern frameworks.
+    *   Building highly responsive, user-centric platforms with modern frameworks. We prioritize performance, accessibility, and scalable frontend architecture.
 *   **🤖 Phase 2: AI & Automation**
-    *   Integrating intelligent automation to streamline workflows and enhance user experiences.
+    *   Integrating intelligent automation to streamline workflows. We are exploring how AI can be practically applied to enhance user experiences and reduce operational friction.
 *   **🏢 Phase 3: Enterprise Solutions**
-    *   Creating secure, scalable backend infrastructures for large-scale clients.
+    *   Creating secure, scalable backend infrastructures for large-scale clients. We design for high availability and data integrity.
 *   **🌍 Open Source Initiatives**
-    *   Developing community-driven tools that give back to the developer ecosystem.
+    *   Developing community-driven tools. We believe in giving back to the developer ecosystem by open-sourcing the utilities and frameworks we build internally.
+
+---
+
+## 🛠️ Our Engineering Stack
+
+We are technology-agnostic but opinionated about performance and maintainability. Here is the stack we use to bring ideas to life:
+
+<div align="center">
+  <!-- Frontend -->
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <br>
+  <!-- Backend -->
+  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
+  <br>
+  <!-- Database -->
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle">
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <br>
+  <!-- Tools & DevOps -->
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions">
+</div>
 
 ---
 
@@ -108,10 +138,10 @@ All code, designs, graphics, and documentation hosted within the VREVIUM organiz
 **Terms of Use:**
 1. **Proprietary Rights:** This software and associated documentation are proprietary and confidential. 
 2. **Restrictions:** You may **not** copy, modify, distribute, sublicense, or sell any part of this software or its derivative works without explicit, written permission from the Founders of VREVIUM.
-3. **No Warranty:** The software is provided "AS IS", without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and non-infringement.
+3. **No Warranty:** The software is provided "AS IS", without warranty of any kind, express or implied.
 4. **Termination:** Any unauthorized use of this material will result in immediate termination of access and may be subject to legal action.
 
-*For licensing inquiries or partnership requests, please contact the Founders.*
+*For licensing inquiries or partnership requests, please contact the Founders via our website.*
 
 ---
 <div align="center">
