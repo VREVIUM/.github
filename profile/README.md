@@ -49,7 +49,7 @@ Our organization is structured to foster collaboration, security, and rapid deve
         <sub><b>Rajat K. Swain</b></sub>
       </a>
       <br />
-      <sub>Co-Founder & Admin/Owner</sub>
+      <sub>Founder & Admin/Owner</sub>
       <br />
       <sub>Core Architecture & Organization Management</sub>
     </td>
@@ -60,7 +60,7 @@ Our organization is structured to foster collaboration, security, and rapid deve
         <sub><b>Byours</b></sub>
       </a>
       <br />
-      <sub>Co-Founder & Admin/Owner</sub>
+      <sub>Founder & Admin/Owner</sub>
       <br />
       <sub>Development, Operations & Strategic Growth</sub>
     </td>
